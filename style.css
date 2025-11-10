@@ -1,0 +1,76 @@
+/* Đặt font và nền chung cho trang */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Hộp form */
+form {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Tiêu đề trang (tùy chọn) */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input, textarea */
+input,
+textarea {
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Hiệu ứng focus */
+input:focus,
+textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+/* Nút Submit */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3b82f6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Nút khi hover */
+button:hover:enabled {
+    background-color: #2563eb;
+}
+
+/* Nút bị disable */
+button:disabled {
+    background-color: #a5b4fc;
+    cursor: not-allowed;
+}
+
+/* Khoảng cách cho Turnstile widget */
+.cf-turnstile {
+    margin-top: 10px;
+    align-self: center;
+}
